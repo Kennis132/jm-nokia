@@ -1,0 +1,6 @@
+Pillow>=13.0.0
+jmcomic==2.7.17
+# jmcomic runtime dependencies, per JMComic-Crawler-Python
+curl_cffi==0.17.1
+pycryptodome
+PyYAML

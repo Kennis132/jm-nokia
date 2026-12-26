@@ -1,0 +1,21 @@
+# Python environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local configuration and logs
+.env
+.env.*
+*.log
+
+# Downloaded/imported content and local catalogs
+data/images/*
+!data/images/.gitkeep
+data/catalog*.json
+
+# Editor files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
